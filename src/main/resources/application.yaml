@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: genai-intro
+
+  mvc:
+    servlet:
+      path: /api
+
+  ai:
+    openai:
+      base-url: https://integrate.api.nvidia.com/v1
+      api-key: ${OPENROUTER_API_KEY}
+      chat:
+        model: nvidia/nemotron-3.5-super-vl-120b-a12b
+
+weather:
+  api:
+    key: ${WEATHER_API_KEY}
